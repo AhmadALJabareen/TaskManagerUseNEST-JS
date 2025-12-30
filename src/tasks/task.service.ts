@@ -24,7 +24,7 @@ export class TaskService {
         if (!user) throw new NotFoundException('User not found');
 
         const task = this.taskRepo.create({
-            title: dto.title.toLocaleLowerCase(),
+            title: dto.title.toLowerCase(),
             description: dto.description,
             isCompleted: false,
             user,
