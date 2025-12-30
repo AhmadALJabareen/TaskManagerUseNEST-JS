@@ -18,7 +18,7 @@ export class UserController {
     constructor(private readonly userService: UserService) { }
 
 
-    @Roles(UserType.ADMIN, UserType.USER)
+    @Roles(UserType.ADMIN)
     @UseGuards(AuthRolesGuard)
     @Get()
     public getAllUsers(): Promise<User[]> {

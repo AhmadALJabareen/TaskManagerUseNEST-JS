@@ -21,5 +21,6 @@ import { ConfigService } from '@nestjs/config';
 ],
   controllers: [UserController],
   providers: [UserService], 
+  exports: [JwtModule, UserService],
 })
 export class UserModule {}

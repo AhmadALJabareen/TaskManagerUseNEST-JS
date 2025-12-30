@@ -57,6 +57,7 @@ export class TaskController {
     @UseGuards(AuthRolesGuard)
     @Post('/admin')
     createTaskByAdmin(@Body() body: AdminCreateTaskDto) {
+        console.log(body);
         return this.taskService.createTaskByAdmin(body);
     }
 
